@@ -1,14 +1,14 @@
 
-# Daily Report — Week XX, Day XX
+# Daily Report — Week 03, Day 04
 
-**Name:**
-**Date:**
+**Name: Vekeghmo Sharrel Laure Muchingam**
+**Date: Friday 31st July 2026**
 
 ## What I learned today
 
-- 
-- 
-- 
+- testing with jest and supertest
+- types of tests and their applications
+- Advantages of supertest and jest in programming
 
 ## What I built
 
@@ -16,7 +16,7 @@ Link to commit / repo: https://github.com/SEED-Cameroon/assignments/pull/14/comm
 
 ## Where I got stuck
 
-(And how — or whether — I got unstuck.)
+installing the right version of jest and perfecting tests to work as they should.
 
 ## Tomorrow's prep
 
