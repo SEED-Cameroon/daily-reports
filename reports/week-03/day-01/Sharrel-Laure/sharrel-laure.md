@@ -11,7 +11,7 @@
 
 ## What I built
 
-Link to commit / repo:
+Link to commit / repo: https://github.com/SEED-Cameroon/assignments/pull/14/commits/a8d587ffbaec1f980f8cfdc160efe71ae457e1eb
 
 ## Where I got stuck
 
