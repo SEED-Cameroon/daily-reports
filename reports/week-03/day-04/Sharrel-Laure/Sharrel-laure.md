@@ -6,8 +6,8 @@
 
 ## What I learned today
 
-- testing with jest and supertest
-- types of tests and their applications
+- Testing with jest and supertest
+- Types of tests and their applications
 - Advantages of supertest and jest in programming
 
 ## What I built
