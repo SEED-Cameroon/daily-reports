@@ -1,0 +1,23 @@
+# Daily Report — Week XX, Day XX
+
+FAVOUR NESINYU
+13/08/2026
+
+## What I learned today
+
+- express.json()
+
+- WE CREATED OUR FIRST API ENDPOINT
+- INSOMNIA AND POSTMAN FOR TESTING API ENDPOINTS
+
+## What I built
+
+CREATED A SERVER WITH EXPRESS AND CREATED OUR FIRST API ENDPOINT
+
+## Where I got stuck
+
+I GOT STUCK TRYING TO UNDERSTAND HOW TO TEST THE API ENDPOINT
+
+## Tomorrow's prep
+
+- [ ] Express JS Crash Course" — Traversy Media
